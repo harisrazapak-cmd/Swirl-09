@@ -1,0 +1,57 @@
+html {
+  background-color: #86efac;
+}
+
+body {
+  font-family: 'Fredoka', sans-serif;
+  background-color: #86efac;
+  color: #052e16;
+  padding: 20px;
+}
+
+a {
+  color: #052e16;
+  font-weight: bold;
+  margin-right: 15px;
+}
+
+audio {
+  display: block;
+  margin: 15px 0;
+}
+
+.p1 {
+  font-size: 18px;
+}
+
+.p2 {
+  background-color: #bbf7d0;
+  padding: 10px;
+  border-left: 5px solid #15803d;
+}
+
+.p3 {
+  color: #14532d;
+  font-style: italic;
+}
+
+button {
+  background-color: #15803d;
+  color: white;
+  border: none;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #14532d;
+}
+
+footer {
+  margin-top: 30px;
+  padding-top: 10px;
+  border-top: 2px solid #15803d;
+  font-size: 14px;
+}
